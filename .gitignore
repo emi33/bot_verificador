@@ -1,0 +1,11 @@
+# Archivos de entorno
+.env
+
+# Dependencias de Python
+venv/
+__pycache__/
+*.pyc
+
+# Archivos de IDE
+.idea/
+.vscode/

@@ -1,0 +1,8 @@
+python-telegram-bot
+google-generativeai
+
+python-dotenv
+pytz
+pymysql
+word2number
+tzdata
