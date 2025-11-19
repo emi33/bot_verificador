@@ -19,8 +19,13 @@ TELEGRAM_TOKEN="TU_TOKEN_DE_TELEGRAM_AQUI"
 # Clave de la API de Gemini (Google AI Studio)
 GEMINI_API_KEY="TU_API_KEY_DE_GEMINI_AQUI"
 
-# URI de conexión a tu base de datos MongoDB (Ej: MySQL)
-MONGO_URI="mongodb://user:password@host:port/?ssl=true&replicaSet=..."
+# URI de conexión a tu base de datos Mysql (Ej: MySQL)
+
+MYSQL_HOST="localhost"
+MYSQL_PORT="3306"
+MYSQL_USER="root"
+MYSQL_PASSWORD="TU_CLAVE_AQUI"
+MYSQL_DATABASE="bot_telegram_contratos"
 
 
 Instalar dependencias:
